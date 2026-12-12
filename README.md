@@ -91,7 +91,6 @@
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=kingwixly&show_icons=true&include_all_commits=true&hide_border=true&border_radius=16&bg_color=fff5fa&title_color=f78fc4&icon_color=c8b6ff&text_color=7a5c6e&custom_title=%CB%9A%E2%82%8A%E2%80%A7+my+stats+%E2%80%A7%E2%82%8A%CB%9A" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kingwixly&layout=compact&langs_count=8&hide_border=true&border_radius=16&bg_color=fff5fa&title_color=f78fc4&text_color=7a5c6e&custom_title=fave+langs+%E2%99%A1" />
 
 <img src="https://streak-stats.demolab.com?user=kingwixly&hide_border=true&border_radius=16&background=fff5fa&ring=ffb3d9&fire=f78fc4&currStreakLabel=f78fc4&sideLabels=7a5c6e&dates=b39aa8&currStreakNum=7a5c6e&sideNums=7a5c6e&stroke=ffd6e8" />
 
