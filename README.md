@@ -1,9 +1,9 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb3d9,50:c8b6ff,100:b8f2e6&height=200&section=header&text=hi,%20i'm%20dani%20♡&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=browsers,%20game%20mods%20%26%20whatever's%20on%20my%20mind&descAlignY=60&descSize=17" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb3d9,50:c8b6ff,100:b8f2e6&height=200&section=header&text=hi,%20i'm%20dani%20%E2%99%A1&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=browsers,%20game%20mods%20and%20whatever's%20on%20my%20mind&descAlignY=60&descSize=17" />
 
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=500&size=22&pause=1200&color=F78FC4&center=true&vCenter=true&width=520&lines=˚₊‧+hi+everyone+‧₊˚;☁︎+its+me+dani+☁︎;⋆+howd+you+get+here%3F+⋆" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=500&size=22&pause=1200&color=F78FC4&center=true&vCenter=true&width=520&lines=%CB%9A%E2%82%8A%E2%80%A7+hi+everyone+%E2%80%A7%E2%82%8A%CB%9A;%E2%98%81%EF%B8%8E+its+me+dani+%E2%98%81%EF%B8%8E;%E2%8B%86+howd+you+get+here%3F+%E2%8B%86" alt="typing" />
 </a>
 
 <br/>
@@ -12,7 +12,7 @@
 <a href="https://discord.gg/T5PQx2HucN"><img src="https://img.shields.io/badge/discord-c8b6ff?style=flat&logo=discord&logoColor=white" /></a>
 <a href="https://switchto.nexus/"><img src="https://img.shields.io/badge/nexus-b8f2e6?style=flat&logo=googlechrome&logoColor=white" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=kingwixly&color=ffb3d9&style=flat&label=visitors+♡" />
+<img src="https://komarev.com/ghpvc/?username=kingwixly&color=ffb3d9&style=flat&label=visitors+%E2%99%A1" />
 
 </div>
 
@@ -90,12 +90,10 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kingwixly&show_icons=true&include_all_commits=true&hide_border=true&border_radius=16&bg_color=fff5fa&title_color=f78fc4&icon_color=c8b6ff&text_color=7a5c6e&custom_title=˚₊‧+my+stats+‧₊˚" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kingwixly&layout=compact&langs_count=8&hide_border=true&border_radius=16&bg_color=fff5fa&title_color=f78fc4&text_color=7a5c6e&custom_title=fave+langs+♡" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kingwixly&show_icons=true&include_all_commits=true&hide_border=true&border_radius=16&bg_color=fff5fa&title_color=f78fc4&icon_color=c8b6ff&text_color=7a5c6e&custom_title=%CB%9A%E2%82%8A%E2%80%A7+my+stats+%E2%80%A7%E2%82%8A%CB%9A" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kingwixly&layout=compact&langs_count=8&hide_border=true&border_radius=16&bg_color=fff5fa&title_color=f78fc4&text_color=7a5c6e&custom_title=fave+langs+%E2%99%A1" />
 
 <img src="https://streak-stats.demolab.com?user=kingwixly&hide_border=true&border_radius=16&background=fff5fa&ring=ffb3d9&fire=f78fc4&currStreakLabel=f78fc4&sideLabels=7a5c6e&dates=b39aa8&currStreakNum=7a5c6e&sideNums=7a5c6e&stroke=ffd6e8" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kingwixly&bg_color=fff5fa&color=7a5c6e&line=f78fc4&point=c8b6ff&area=true&area_color=ffd6e8&hide_border=true&radius=16&custom_title=lil+contribution+graph+⋆" />
 
 </div>
 
