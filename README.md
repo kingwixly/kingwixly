@@ -107,7 +107,7 @@
 
 <div align="center">
 
-<sub>(っ˘ω˘ς ) &nbsp;thanks for stopping by, go touch some grass for me &nbsp;♡</sub>
+<sub>=0-0= &nbsp;thanks for stopping by, go touch some grass for me &nbsp;♡</sub>
 
 </div>
 
