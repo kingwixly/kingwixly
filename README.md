@@ -69,11 +69,11 @@
 
 | | project | what it is | vibe check |
 |:-:|:--|:--|:-:|
-| 🎀 | **[nexus](https://switchto.nexus/)** | my own web browser, built on servo | ![](https://img.shields.io/badge/thriving-b8f2e6?style=flat) |
-| 🛩️ | **A-10E Thunderbolt II** | a souped-up warthog mod for nuclear option | ![](https://img.shields.io/badge/all%20done-ffb3d9?style=flat) |
-| 🧁 | **AH-31 Kukri** | attack helicopter mod for nuclear option, livery kit included | ![](https://img.shields.io/badge/in%20the%20oven-ffd6a5?style=flat) |
-| 🫧 | **Vector6** | a lil discord bot living on cloudflare | ![](https://img.shields.io/badge/thriving-b8f2e6?style=flat) |
-| 💤 | **Aurora** | from-scratch C++ chess engine with an NNUE brain | ![](https://img.shields.io/badge/napping-c8b6ff?style=flat) |
+| 🎀 | **[nexus](https://switchto.nexus/)** | my own web browser, built off servo (now a fork of) | ![](https://img.shields.io/badge/thriving-b8f2e6?style=flat) |
+| 🛩️ | **A-10E Thunderbolt II** | a warthog mod for nucop | ![](https://img.shields.io/badge/all%20done-ffb3d9?style=flat) |
+| 🧁 | **AH-31 Kukri** | attack helicopter mod for nucop | ![](https://img.shields.io/badge/in%20the%20oven-ffd6a5?style=flat) |
+| 🫧 | **Vector6** | a discord bot using cloudflare workers | ![](https://img.shields.io/badge/thriving-b8f2e6?style=flat) |
+| 💤 | **Aurora** | scratch-built C++ chess engine running an NNUE | ![](https://img.shields.io/badge/napping-c8b6ff?style=flat) |
 
 <p align="center">⋆ ˚｡⋆୨୧˚ ─────────────── ˚୨୧⋆｡˚ ⋆</p>
 
@@ -103,7 +103,7 @@
 
 ## ˚₊‧ ꒰ა find me elsewhere ໒꒱ ‧₊˚
 
-- 🎥 &nbsp;**youtube** — military hardware explainers → https://www.youtube.com/@kingwxl (inactive)
+- 🎥 &nbsp;**youtube** — My Old YouTube → https://www.youtube.com/@kingwxl (inactive)
 - 💬 &nbsp;**discord** — OnPoint → https://discord.gg/T5PQx2HucN
 
 <br/>
