@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb3d9,50:c8b6ff,100:b8f2e6&height=200&section=header&text=hi,%20i'm%20dani%20%E2%99%A1&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=whatever's%20on%20my%20mind&descAlignY=60&descSize=17" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb3d9,50:c8b6ff,100:b8f2e6&height=200&section=header&text=hi,%20i'm%20dani%20%E2%99%A1&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=making%20whatever's%20on%20my%20mind&descAlignY=60&descSize=17" />
 
 <div align="center">
 
